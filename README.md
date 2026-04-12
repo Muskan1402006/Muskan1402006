@@ -7,6 +7,25 @@ Currently improving my skills in Python, Dialogflow, and web basics while collab
 
 ---
 
+## 🚀 Experience
+
+### 🤖 Tejas – Civic Tech AI Chatbot
+- Designed and developed an AI chatbot focused on civic problem awareness and assistance
+- Worked on conversation design, intents, and real-world use cases
+- Presented the project at a national-level innovation platform
+
+### 💼 CDAC Internship
+- Gained practical exposure to software development workflow and tools
+- Learned project structuring, documentation, and implementation practices
+- Improved understanding of real-time development environments
+
+### 🌱 Open Source Contributions
+- Contributed to beginner-friendly repositories on GitHub
+- Worked on documentation improvements, small fixes, and pull requests
+- Learned collaboration using branches, commits, and PR workflow
+
+---
+
 ## 🚀 Current Focus
 - Building and improving chatbot projects
 - Learning Git, GitHub, and open source workflow
@@ -23,8 +42,8 @@ Currently improving my skills in Python, Dialogflow, and web basics while collab
 ---
 
 ## 📌 Highlight Projects
-- **Dialogflow Chatbot Project** – Conversational bot with intents and responses
-- **Open Source Contributions** – Pull requests, documentation improvements, and beginner issues
+- Dialogflow Chatbot Project – Conversational bot with intents and responses
+- Open Source Contributions – PRs, documentation improvements, beginner issues
 
 ---
 
@@ -34,9 +53,10 @@ I actively explore beginner-friendly repositories, work on `good first issue` ta
 ---
 
 ## 📊 GitHub Stats
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Muskan1402006&show_icons=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Muskan1402006&layout=compact)
+![Muskan's GitHub stats](https://github-readme-stats.vercel.app/api?username=Muskan1402006&show_icons=true&theme=default&cache_seconds=1800)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Muskan1402006&layout=compact&theme=default&cache_seconds=1800)
 
 ---
 
@@ -45,4 +65,4 @@ I actively explore beginner-friendly repositories, work on `good first issue` ta
 
 ---
 
-⭐ *“Learning by building, improving by contributing.”*
+⭐ *Learning by building. Growing by contributing.*
