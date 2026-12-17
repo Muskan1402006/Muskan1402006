@@ -1,3 +1,4 @@
+# 🌟 Muskan | AI • Software Development • Innovation
 
 <!-- =============== ANIMATED HEADER =============== -->
 
@@ -7,12 +8,13 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2500&pause=900&color=A78BFA&center=true&vCenter=true&width=650&lines=Computer+Science+Student;Exploring+Artificial+Intelligence;Building+Computer+Vision+Projects;Learning+and+Building+Every+Day" />
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/Muskan1402006">
 <img src="https://img.shields.io/badge/GitHub-Profile-8B5CF6?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="https://www.linkedin.com/in/muskan-67b3a3331">
+
+<a href="https://www.linkedin.com/in/muskan-itkan-67b3a3331/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
@@ -84,7 +86,7 @@ AI-powered Indian mess food recognition.
 
 - Custom Indian food dataset
 - YOLO-based food detection
-- Food classification experiments
+- ResNet18 food classification
 - Model training and evaluation
 
 </td>
@@ -119,12 +121,13 @@ Multilingual AI-powered civic governance chatbot.
 
 <h3>🚲 VELO</h3>
 
-Sustainable campus mobility initiative.
+Bicycle-first sustainable campus mobility initiative.
 
-- Bicycle and EV sharing concept
-- QR/OTP-based booking
-- Campus mobility solution
-- Startup and funding initiative
+- Cycle-based campus transportation
+- QR/OTP-based bicycle pickup and return
+- Bicycle booking and availability management
+- Booking reminders and digital payment integration
+- Exploring incubation and seed funding opportunities
 
 </td>
 </tr>
@@ -172,11 +175,11 @@ E-Summit 2026
 </td>
 <td align="center" width="50%">
 
-### 🏅 2nd Runner-Up
+### 🥈 2nd Runner-Up
 
 **Reconstruction Realities**
 
-IIT Delhi
+IIT Delhi – Tryst'26
 
 </td>
 </tr>
@@ -188,7 +191,7 @@ IIT Delhi
 
 **India Innovates 2026**
 
-National-level innovation platform
+Bharat Mandapam
 
 </td>
 <td align="center" width="50%">
@@ -197,7 +200,7 @@ National-level innovation platform
 
 **Green Velocity Challenge**
 
-IIT Delhi
+IIT Delhi – Tryst'26
 
 </td>
 </tr>
@@ -207,7 +210,7 @@ IIT Delhi
 
 ### 🚲 VELO
 
-**Seed Funding Achievement**
+**Exploring Incubation & Seed Funding Opportunities**
 
 </td>
 </tr>
@@ -218,11 +221,13 @@ IIT Delhi
 ## 💼 Experience & Learning
 
 **CDAC – Technical Internship**
+
 - Exposure to networking and cybersecurity tools.
 - Practical learning of technical workflows.
 - Technical documentation and implementation.
 
 **Open Source Development**
+
 - Exploring beginner-friendly repositories.
 - Learning Git branching and pull requests.
 - Practicing collaborative development.
@@ -263,7 +268,7 @@ IIT Delhi
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-<a href="https://www.linkedin.com/in/muskan-67b3a3331">
+<a href="https://www.linkedin.com/in/muskan-itkan-67b3a3331/">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
