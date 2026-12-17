@@ -1,5 +1,3 @@
-# 🌟 Muskan | AI • Software Development • Innovation
-
 <!-- =============== ANIMATED HEADER =============== -->
 
 <div align="center">
@@ -119,22 +117,6 @@ Multilingual AI-powered civic governance chatbot.
 </td>
 <td width="50%">
 
-<h3>🚲 VELO</h3>
-
-Bicycle-first sustainable campus mobility initiative.
-
-- Cycle-based campus transportation
-- QR/OTP-based bicycle pickup and return
-- Bicycle booking and availability management
-- Booking reminders and digital payment integration
-- Exploring incubation and seed funding opportunities
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
 <h3>👁️ Computer Vision</h3>
 
 Exploring computer vision and image processing.
@@ -144,6 +126,9 @@ Exploring computer vision and image processing.
 - Deep learning experiments
 
 </td>
+</tr>
+
+<tr>
 <td width="50%">
 
 <h3>💬 Dialogflow Chatbot</h3>
@@ -155,6 +140,7 @@ Conversational AI application.
 - Automated responses
 
 </td>
+<td width="50%"></td>
 </tr>
 </table>
 
@@ -210,7 +196,7 @@ IIT Delhi – Tryst'26
 
 ### 🚲 VELO
 
-**Exploring Incubation & Seed Funding Opportunities**
+**Seed Funding Achievement**
 
 </td>
 </tr>
